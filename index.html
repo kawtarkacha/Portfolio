@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kawtar KACHA — Consultante ServiceNow & GRC</title>
+<meta name="description" content="Portfolio de Kawtar KACHA, Consultante ServiceNow quadruple certifiée (CSA, CIS-HR, CAD, CIS-DF) et qualifiée GRC chez Devoteam, Rabat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#FAFAF8;--bg2:#F0EEF8;--bg3:#FFF;
+  --purple:#6B4FBB;--purple-l:#EDE9FB;--purple-m:#A78EE0;
+  --pink:#E0407B;--pink-l:#FDE9F1;
+  --teal:#0EA87A;--teal-l:#E2F7EF;
+  --amber:#E08C1A;--amber-l:#FEF3DC;
+  --blue:#2B6CB0;--blue-l:#EBF4FF;
+  --dark:#1A1535;--mid:#5A5478;--light:#9490AA;
+  --r:14px;--r2:24px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--dark);overflow-x:hidden}
+
+nav{background:#fff;border-bottom:1px solid #EDEAF8;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:64px;position:sticky;top:0;z-index:50;box-shadow:0 1px 12px rgba(107,79,187,.06)}
+.nav-logo{font-weight:800;font-size:1.15rem;color:var(--purple);letter-spacing:-.02em}
+.nav-links{display:flex;gap:1.5rem;list-style:none}
+.nav-links a{font-size:.82rem;font-weight:600;color:var(--mid);text-decoration:none;padding:.35rem .7rem;border-radius:10px;transition:all .2s}
+.nav-links a:hover{background:var(--purple-l);color:var(--purple)}
+.nav-cta{background:var(--purple);color:#fff;padding:.4rem 1rem;border-radius:99px;font-size:.8rem;font-weight:700;text-decoration:none;transition:all .2s}
+.nav-cta:hover{background:#5A3EA8}
+
+.hero{background:#fff;padding:5rem 2rem 4rem;text-align:center;border-bottom:1px solid #EDEAF8;position:relative;overflow:hidden}
+.hero-blob{position:absolute;border-radius:50%;pointer-events:none;opacity:.45}
+.blob1{top:-80px;right:-80px;width:380px;height:380px;background:var(--purple-l)}
+.blob2{bottom:-100px;left:-60px;width:280px;height:280px;background:var(--pink-l)}
+.blob3{top:40%;left:10%;width:160px;height:160px;background:var(--teal-l);opacity:.3}
+.avatar-ring{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#6B4FBB,#E0407B);padding:3px;margin:0 auto 1.2rem;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.avatar-inner{width:100%;height:100%;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:2.1rem;font-weight:800;color:var(--purple)}
+.hero-eyebrow{font-size:.73rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--purple);margin-bottom:.7rem;position:relative;z-index:1}
+.hero-name{font-size:clamp(2.5rem,6vw,4rem);font-weight:800;letter-spacing:-.03em;line-height:1;margin-bottom:.6rem;position:relative;z-index:1}
+.hero-name .first{color:var(--dark)}.hero-name .last{color:var(--purple)}
+.hero-typed{font-size:1.05rem;color:var(--mid);min-height:1.8em;margin-bottom:1.3rem;position:relative;z-index:1}
+.cursor{display:inline-block;width:2px;height:1em;background:var(--pink);vertical-align:middle;animation:blink .85s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+.hero-desc{max-width:540px;margin:0 auto 1.75rem;color:var(--mid);font-size:.93rem;line-height:1.75;position:relative;z-index:1}
+.hero-pills{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:2rem;position:relative;z-index:1}
+.pill{font-size:.72rem;font-weight:700;padding:.32rem .85rem;border-radius:99px;letter-spacing:.04em}
+.pill-p{background:var(--purple-l);color:var(--purple)}
+.pill-pk{background:var(--pink-l);color:var(--pink)}
+.pill-t{background:var(--teal-l);color:var(--teal)}
+.pill-a{background:var(--amber-l);color:var(--amber)}
+.pill-b{background:var(--blue-l);color:var(--blue)}
+.hero-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+.btn{padding:.7rem 1.6rem;border-radius:99px;font-weight:700;font-size:.85rem;cursor:pointer;border:none;transition:all .2s;font-family:inherit;letter-spacing:.01em;text-decoration:none;display:inline-block}
+.btn-p{background:var(--purple);color:#fff}.btn-p:hover{background:#5A3EA8;transform:translateY(-1px)}
+.btn-o{background:#fff;color:var(--purple);border:2px solid var(--purple)}.btn-o:hover{background:var(--purple-l);transform:translateY(-1px)}
+
+section{padding:4rem 2rem;max-width:920px;margin:0 auto}
+.section-tag{display:inline-flex;align-items:center;gap:.4rem;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--purple);background:var(--purple-l);padding:.28rem .8rem;border-radius:99px;margin-bottom:1rem}
+.section-title{font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:800;letter-spacing:-.025em;line-height:1.15;margin-bottom:2rem}
+.section-title span{color:var(--purple)}
+
+.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin-bottom:2.5rem}
+.stat-box{background:#fff;border:1.5px solid #EDEAF8;border-radius:var(--r2);padding:1.25rem;text-align:center;transition:transform .2s,border-color .2s,box-shadow .2s}
+.stat-box:hover{transform:translateY(-4px);border-color:var(--purple-m);box-shadow:0 8px 24px rgba(107,79,187,.1)}
+.stat-n{font-size:2.2rem;font-weight:800;line-height:1}
+.stat-l{font-size:.73rem;color:var(--mid);margin-top:.25rem;font-weight:500}
+.about-text{color:var(--mid);line-height:1.85;font-size:.93rem}
+.about-text strong{color:var(--dark);font-weight:700}
+.about-text p+p{margin-top:1rem}
+
+.stripe{background:var(--bg2);padding:1px 0}
+
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:1rem}
+.cert-card{background:#fff;border:1.5px solid #EDEAF8;border-radius:var(--r2);padding:1.3rem;position:relative;overflow:hidden;transition:all .25s;cursor:default}
+.cert-card:hover{transform:translateY(-5px);box-shadow:0 10px 28px rgba(107,79,187,.1)}
+.cert-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;border-radius:4px 4px 0 0}
+.cc-sn::before{background:linear-gradient(90deg,#6B4FBB,#A78EE0)}
+.cc-grc::before{background:linear-gradient(90deg,#E08C1A,#F5B942)}
+.cert-year{font-size:.67rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.4rem}
+.cc-sn .cert-year{color:var(--purple)}.cc-grc .cert-year{color:var(--amber)}
+.cert-code{font-family:'Fira Code',monospace;font-size:1.15rem;font-weight:500;color:var(--dark);margin-bottom:.3rem}
+.cert-desc{font-size:.73rem;color:var(--mid);line-height:1.45}
+.cert-tag{display:inline-block;font-size:.62rem;font-weight:700;padding:.22rem .55rem;border-radius:99px;margin-top:.55rem}
+.cc-sn .cert-tag{background:var(--purple-l);color:var(--purple)}
+.cc-grc .cert-tag{background:var(--amber-l);color:var(--amber)}
+
+.fun-counter{display:inline-flex;align-items:center;gap:.5rem;background:var(--purple-l);border-radius:99px;padding:.38rem 1.1rem;font-size:.82rem;color:var(--purple);font-weight:700;margin-bottom:1.25rem;cursor:pointer;transition:all .2s;border:none;font-family:inherit}
+.fun-counter:hover{background:var(--purple);color:#fff}
+
+.mod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.mod-card{border-radius:var(--r2);padding:1.5rem;transition:transform .2s,box-shadow .2s;cursor:default}
+.mod-card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.06)}
+.mc-itsm{background:var(--purple-l)}.mc-fsm{background:var(--teal-l)}
+.mc-hrsd{background:var(--blue-l)}.mc-csm{background:var(--pink-l)}
+.mc-dev{background:#FFF0F6}.mc-grc{background:var(--amber-l)}
+.mod-icon{font-size:1.8rem;margin-bottom:.65rem}
+.mod-title{font-size:1rem;font-weight:800;margin-bottom:.45rem}
+.mc-itsm .mod-title{color:var(--purple)}.mc-fsm .mod-title{color:var(--teal)}
+.mc-hrsd .mod-title{color:var(--blue)}.mc-csm .mod-title{color:var(--pink)}
+.mc-dev .mod-title{color:#C0256A}.mc-grc .mod-title{color:var(--amber)}
+.mod-desc{font-size:.77rem;line-height:1.65;color:var(--mid)}
+.mod-chips{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.8rem}
+.chip{font-size:.62rem;font-weight:700;padding:.22rem .5rem;border-radius:7px;background:rgba(255,255,255,.75);color:var(--dark)}
+
+.tl-wrap{position:relative;padding-left:1.75rem}
+.tl-wrap::before{content:'';position:absolute;left:.45rem;top:.5rem;bottom:0;width:2px;background:#EDEAF8;border-radius:2px}
+.tl-item{position:relative;padding-bottom:2.25rem}
+.tl-dot{position:absolute;left:-1.3rem;top:.4rem;width:13px;height:13px;border-radius:50%;border:2.5px solid #fff}
+.tl-dot-p{background:var(--purple);box-shadow:0 0 0 3px var(--purple-l)}
+.tl-dot-g{background:var(--amber);box-shadow:0 0 0 3px var(--amber-l)}
+.tl-dot-m{background:#CBD5E0;box-shadow:0 0 0 3px #EDF2F7}
+.tl-date{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--light);margin-bottom:.28rem}
+.tl-role{font-size:1.02rem;font-weight:800;color:var(--dark);margin-bottom:.12rem}
+.tl-place{font-size:.82rem;color:var(--mid);margin-bottom:.65rem}
+.tl-badges{display:flex;flex-wrap:wrap;gap:.38rem}
+.badge{font-size:.63rem;font-weight:700;padding:.22rem .58rem;border-radius:7px;text-transform:uppercase;letter-spacing:.04em}
+.bd-p{background:var(--purple-l);color:var(--purple)}.bd-t{background:var(--teal-l);color:var(--teal)}
+.bd-b{background:var(--blue-l);color:var(--blue)}.bd-pk{background:var(--pink-l);color:var(--pink)}
+.bd-a{background:var(--amber-l);color:var(--amber)}.bd-m{background:#EDF2F7;color:#4A5568}
+
+.skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.sk-title{font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--purple);margin-bottom:1rem}
+.sk-row{margin-bottom:.9rem}
+.sk-top{display:flex;justify-content:space-between;font-size:.82rem;margin-bottom:.32rem}
+.sk-name{font-weight:600;color:var(--dark)}.sk-pct{font-size:.72rem;color:var(--light);font-weight:500}
+.sk-track{height:7px;background:#EDEAF8;border-radius:99px;overflow:hidden}
+.sk-fill{height:100%;border-radius:99px;width:0;transition:width 1.15s cubic-bezier(.4,0,.2,1)}
+.sf-p{background:linear-gradient(90deg,#6B4FBB,#A78EE0)}
+.sf-pk{background:linear-gradient(90deg,#E0407B,#F472B6)}
+.sf-t{background:linear-gradient(90deg,#0EA87A,#34D399)}
+
+.lang-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:.8rem;margin-bottom:2rem}
+.lang-card{background:#fff;border:1.5px solid #EDEAF8;border-radius:var(--r);padding:1rem;text-align:center;transition:all .2s}
+.lang-card:hover{border-color:var(--purple-m);transform:translateY(-2px)}
+.lang-name{font-weight:800;font-size:.88rem;color:var(--dark)}
+.lang-level{font-size:.7rem;color:var(--mid);margin-top:.1rem}
+.lang-dots{display:flex;gap:4px;justify-content:center;margin-top:.5rem}
+.dot{width:9px;height:9px;border-radius:50%;background:#EDEAF8}
+.dot.on{background:var(--purple)}
+
+.contact-box{background:#fff;border-radius:var(--r2);padding:2.5rem;border:1.5px solid #EDEAF8}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.c-link{display:flex;align-items:center;gap:.8rem;padding:.75rem .9rem;border-radius:var(--r);color:var(--mid);text-decoration:none;font-size:.88rem;transition:all .2s;margin-bottom:.4rem}
+.c-link:hover{background:var(--purple-l);color:var(--purple)}
+.c-link i{font-size:1.15rem;color:var(--purple)}
+.c-form{display:flex;flex-direction:column;gap:.8rem}
+.c-input{border:1.5px solid #EDEAF8;border-radius:var(--r);padding:.7rem 1rem;font-family:inherit;font-size:.88rem;color:var(--dark);outline:none;transition:border-color .2s;background:#FAFAF8}
+.c-input:focus{border-color:var(--purple)}
+.c-input::placeholder{color:var(--light)}
+
+footer{text-align:center;padding:2.5rem;color:var(--light);font-size:.78rem;border-top:1px solid #EDEAF8;background:#fff}
+footer span{color:var(--purple);font-weight:700}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:700px){
+  .contact-grid,.skill-grid{grid-template-columns:1fr}
+  nav{padding:0 1rem}.nav-cta{display:none}
+  section{padding:2.75rem 1rem}
+  .hero{padding:3rem 1rem 2.5rem}
+  .hero-name{font-size:2.4rem}
+  .tl-wrap{padding-left:1.25rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">KK ✦</div>
+  <ul class="nav-links">
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#certs">Certifs</a></li>
+    <li><a href="#modules">Expertise</a></li>
+    <li><a href="#xp">Parcours</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="mailto:kecha.kawtar@gmail.com">Me contacter</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-blob blob1"></div>
+  <div class="hero-blob blob2"></div>
+  <div class="hero-blob blob3"></div>
+  <div class="avatar-ring"><div class="avatar-inner">KK</div></div>
+  <p class="hero-eyebrow">Consultante ServiceNow · GRC · Devoteam · Rabat</p>
+  <h1 class="hero-name"><span class="first">Kawtar </span><span class="last">KACHA</span></h1>
+  <p class="hero-typed"><span id="typed"></span><span class="cursor"></span></p>
+  <p class="hero-desc">Ingénieure de solution avec 2 ans chez Devoteam. Je conçois et déploie des solutions ServiceNow sur ITSM, FSM, HRSD et CSM — des ateliers BA jusqu'à la mise en production.</p>
+  <div class="hero-pills">
+    <span class="pill pill-p">ServiceNow</span>
+    <span class="pill pill-pk">GRC</span>
+    <span class="pill pill-t">ITSM · FSM</span>
+    <span class="pill pill-a">HRSD · CSM</span>
+    <span class="pill pill-b">JavaScript</span>
+    <span class="pill pill-p">Ateliers BA</span>
+  </div>
+  <div class="hero-btns">
+    <a class="btn btn-p" href="#contact">Me contacter 👋</a>
+    <a class="btn btn-o" href="#xp">Mon parcours →</a>
+  </div>
+</div>
+
+<section id="about" class="reveal">
+  <div class="section-tag"><i class="ti ti-user" aria-hidden="true"></i> À propos</div>
+  <h2 class="section-title">Profil hybride <span>Tech & GRC</span></h2>
+  <div class="stats-row">
+    <div class="stat-box"><div class="stat-n" style="color:var(--purple)">2+</div><div class="stat-l">Ans Devoteam</div></div>
+    <div class="stat-box"><div class="stat-n" style="color:var(--pink)">5</div><div class="stat-l">Certifications</div></div>
+    <div class="stat-box"><div class="stat-n" style="color:var(--teal)">4</div><div class="stat-l">Modules ServiceNow</div></div>
+    <div class="stat-box"><div class="stat-n" style="color:var(--amber)">3</div><div class="stat-l">Langues courantes</div></div>
+    <div class="stat-box"><div class="stat-n" style="color:var(--blue)">∞</div><div class="stat-l">Curiosité</div></div>
+  </div>
+  <div class="about-text">
+    <p>Consultante ServiceNow chez <strong>Devoteam</strong>, je travaille sur des projets grands comptes couvrant les modules <strong>ITSM, FSM, HRSD et CSM</strong>. Mon quotidien : animer des ateliers BA, développer en JavaScript, intégrer GitHub / GitLab / NetSuite et livrer des solutions alignées OOB.</p>
+    <p>En parallèle, j'ai obtenu une <strong>qualification GRC</strong> en 2026 (Gouvernance, Risque & Conformité) via JOBINTEC · CDG · Maroc Numeric Cluster — un profil hybride Tech + GRC que peu de consultants ont.</p>
+    <p>Mon ambition : évoluer vers un rôle de <strong>Business Analyst</strong> ou <strong>Chef de Projet IT</strong> sur des périmètres internationaux.</p>
+  </div>
+</section>
+
+<div class="stripe">
+<section id="certs" class="reveal">
+  <div class="section-tag"><i class="ti ti-certificate" aria-hidden="true"></i> Certifications</div>
+  <h2 class="section-title">Mes <span>certifications</span></h2>
+  <button class="fun-counter" id="vc-btn" onclick="bumpCount()">
+    <i class="ti ti-eye" aria-hidden="true"></i>
+    <span id="vc-num">247</span> recruteurs ont visité ce profil
+  </button>
+  <div class="cert-grid">
+    <div class="cert-card cc-sn">
+      <div class="cert-year">2024</div>
+      <div class="cert-code">CSA</div>
+      <div class="cert-desc">Certified System Administrator ServiceNow</div>
+      <span class="cert-tag">ServiceNow</span>
+    </div>
+    <div class="cert-card cc-sn">
+      <div class="cert-year">2025</div>
+      <div class="cert-code">CIS-HR</div>
+      <div class="cert-desc">Certified Implementation Specialist — HR Service Delivery</div>
+      <span class="cert-tag">ServiceNow</span>
+    </div>
+    <div class="cert-card cc-sn">
+      <div class="cert-year">2025</div>
+      <div class="cert-code">CAD</div>
+      <div class="cert-desc">Certified Application Developer</div>
+      <span class="cert-tag">ServiceNow</span>
+    </div>
+    <div class="cert-card cc-sn" style="border-color:var(--purple-m)">
+      <div class="cert-year">Juin 2026 ✨</div>
+      <div class="cert-code">CIS-DF</div>
+      <div class="cert-desc">Discovery & Service Mapping Fundamentals</div>
+      <span class="cert-tag">ServiceNow</span>
+    </div>
+    <div class="cert-card cc-grc" style="border-color:#F5B942">
+      <div class="cert-year">Avr. 2026 🏅</div>
+      <div class="cert-code">GRC</div>
+      <div class="cert-desc">Consultant Gouvernance, Risque & Conformité — JOBINTEC · CDG · Maroc Numeric Cluster</div>
+      <span class="cert-tag">Qualification pro</span>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="modules" class="reveal">
+  <div class="section-tag"><i class="ti ti-layout-grid" aria-hidden="true"></i> Expertise</div>
+  <h2 class="section-title">Ce que je <span>maîtrise</span></h2>
+  <div class="mod-grid">
+    <div class="mod-card mc-itsm">
+      <div class="mod-icon">⚙️</div>
+      <div class="mod-title">ITSM</div>
+      <div class="mod-desc">Incident, Change & Problem Management. Configuration OOB, SLAs, workflows, tableaux de bord.</div>
+      <div class="mod-chips"><span class="chip">Incident</span><span class="chip">Change</span><span class="chip">Problem</span><span class="chip">OOB</span></div>
+    </div>
+    <div class="mod-card mc-fsm">
+      <div class="mod-icon">📍</div>
+      <div class="mod-title">FSM</div>
+      <div class="mod-desc">Field Service Management. Gestion interventions terrain, dispatch techniciens, automatisations Flow Designer.</div>
+      <div class="mod-chips"><span class="chip">Dispatch</span><span class="chip">Flow Designer</span><span class="chip">Terrain</span></div>
+    </div>
+    <div class="mod-card mc-hrsd">
+      <div class="mod-icon">👥</div>
+      <div class="mod-title">HRSD</div>
+      <div class="mod-desc">HR Service Delivery. Portails employés, signature électronique, catalogues de services RH.</div>
+      <div class="mod-chips"><span class="chip">HR Catalog</span><span class="chip">E-signature</span><span class="chip">Portail</span></div>
+    </div>
+    <div class="mod-card mc-csm">
+      <div class="mod-icon">🎧</div>
+      <div class="mod-title">CSM</div>
+      <div class="mod-desc">Customer Service Management. Portail client, workspace agent, intégrations GitHub, GitLab, NetSuite.</div>
+      <div class="mod-chips"><span class="chip">GitHub</span><span class="chip">GitLab</span><span class="chip">NetSuite</span><span class="chip">REST API</span></div>
+    </div>
+    <div class="mod-card mc-dev">
+      <div class="mod-icon">💻</div>
+      <div class="mod-title">Développement</div>
+      <div class="mod-desc">JavaScript, Business Rules, Client Scripts, UI Policies, Transform Maps, Flow Designer.</div>
+      <div class="mod-chips"><span class="chip">JavaScript</span><span class="chip">Business Rules</span><span class="chip">UI Policies</span></div>
+    </div>
+    <div class="mod-card mc-grc">
+      <div class="mod-icon">🛡️</div>
+      <div class="mod-title">GRC</div>
+      <div class="mod-desc">Gouvernance IT, gestion des risques, conformité réglementaire et Data Protection.</div>
+      <div class="mod-chips"><span class="chip">Gouvernance</span><span class="chip">Risques</span><span class="chip">Conformité</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="stripe">
+<section id="xp" class="reveal">
+  <div class="section-tag"><i class="ti ti-briefcase" aria-hidden="true"></i> Parcours</div>
+  <h2 class="section-title">Mon <span>expérience</span></h2>
+  <div class="tl-wrap">
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-p"></div>
+      <div class="tl-date">Déc. 2024 — Présent</div>
+      <div class="tl-role">Consultante ServiceNow</div>
+      <div class="tl-place">Devoteam · Rabat, Maroc</div>
+      <div class="tl-badges">
+        <span class="badge bd-p">ITSM</span><span class="badge bd-t">FSM</span><span class="badge bd-b">HRSD</span><span class="badge bd-pk">CSM</span><span class="badge bd-m">Ateliers BA</span><span class="badge bd-m">JavaScript</span><span class="badge bd-m">TMA</span>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-g"></div>
+      <div class="tl-date">Déc. 2025 — Avr. 2026</div>
+      <div class="tl-role">Formation GRC — Consultant Gouvernance, Risque & Conformité</div>
+      <div class="tl-place">JOBINTEC · CDG · Maroc Numeric Cluster — Data Protect</div>
+      <div class="tl-badges"><span class="badge bd-a">GRC</span><span class="badge bd-a">Conformité</span><span class="badge bd-a">Risques</span></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-m"></div>
+      <div class="tl-date">Mars — Sept. 2024</div>
+      <div class="tl-role">Stagiaire PFE — Développement ServiceNow</div>
+      <div class="tl-place">Devoteam · Rabat</div>
+      <div class="tl-badges"><span class="badge bd-p">ServiceNow</span><span class="badge bd-m">Flow Designer</span><span class="badge bd-m">JavaScript</span></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-m"></div>
+      <div class="tl-date">Juil. — Sept. 2023</div>
+      <div class="tl-role">Stagiaire Développeuse Web</div>
+      <div class="tl-place">Ministère de la Transition Énergétique · Rabat</div>
+      <div class="tl-badges"><span class="badge bd-t">Django</span><span class="badge bd-t">Python</span><span class="badge bd-m">Bootstrap</span></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-m"></div>
+      <div class="tl-date">Juil. — Août 2022</div>
+      <div class="tl-role">Stagiaire — Automatisation Logistique</div>
+      <div class="tl-place">Safran Electronics & Defense · Nouaceur</div>
+      <div class="tl-badges"><span class="badge bd-m">Excel</span><span class="badge bd-m">VBA</span></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="skills" class="reveal">
+  <div class="section-tag"><i class="ti ti-chart-bar" aria-hidden="true"></i> Compétences</div>
+  <h2 class="section-title">Stack <span>technique</span></h2>
+  <div class="skill-grid">
+    <div>
+      <div class="sk-title">ServiceNow & Intégrations</div>
+      <div class="sk-row"><div class="sk-top"><span class="sk-name">ITSM / FSM / HRSD / CSM</span><span class="sk-pct">90%</span></div><div class="sk-track"><div class="sk-fill sf-p" data-w="90"></div></div></div>
+      <div class="sk-row"><div class="sk-top"><span class="sk-name">JavaScript / Business Rules</span><span class="sk-pct">85%</span></div><div class="sk-track"><div class="sk-fill sf-p" data-w="85"></div></div></div>
+      <div class="sk-row"><div class="sk-top"><span class="sk-name">Flow Designer / Automatisation</span><span class="sk-pct">82%</span></div><div class="sk-track"><div class="sk-fill sf-p" data-w="82"></div></div></div>
+      <div class="sk-row"><div class="sk-top"><span class="sk-name">Intégrations REST / API</span><span class="sk-pct">72%</span></div><div class="sk-track"><div class="sk-fill sf-p" data-w="72"></div></div></div>
+    </div>
+    <div>
+      <div class="sk-title">Transversal & Tech</div>
+      <div class="sk-row"><div class="sk-top"><span class="sk-name">Ateliers BA & Communication</span><span class="sk-pct">90%</span></div><div class="sk-track"><div class="sk-fill sf-pk" data-w="90"></div></div></div>
+      <div class="sk-row"><div class="sk-top"><span class="sk-name">GRC & Conformité</span><span class="sk-pct">74%</span></div><div class="sk-track"><div class="sk-fill sf-pk" data-w="74"></div></div></div>
+      <div class="sk-row"><div class="sk-top"><span class="sk-name">Python / Django</span><span class="sk-pct">65%</span></div><div class="sk-track"><div class="sk-fill sf-t" data-w="65"></div></div></div>
+      <div class="sk-row"><div class="sk-top"><span class="sk-name">SQL / Oracle</span><span class="sk-pct">62%</span></div><div class="sk-track"><div class="sk-fill sf-t" data-w="62"></div></div></div>
+    </div>
+  </div>
+  <div style="margin-top:2.5rem">
+    <div class="sk-title" style="margin-bottom:1rem">Langues</div>
+    <div class="lang-grid">
+      <div class="lang-card"><div class="lang-name">Arabe</div><div class="lang-level">Langue maternelle</div><div class="lang-dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
+      <div class="lang-card"><div class="lang-name">Français</div><div class="lang-level">Courant — C1</div><div class="lang-dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div></div>
+      <div class="lang-card"><div class="lang-name">Anglais</div><div class="lang-level">Courant — B2/C1</div><div class="lang-dots"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div></div>
+      <div class="lang-card"><div class="lang-name">Mandarin</div><div class="lang-level">Notions — A1</div><div class="lang-dots"><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="stripe">
+<section id="contact" class="reveal">
+  <div class="section-tag"><i class="ti ti-send" aria-hidden="true"></i> Contact</div>
+  <h2 class="section-title">Travaillons <span>ensemble</span> 🤝</h2>
+  <div class="contact-box">
+    <div class="contact-grid">
+      <div>
+        <p style="color:var(--mid);font-size:.9rem;line-height:1.8;margin-bottom:1.5rem">Ouverte aux opportunités en consulting ServiceNow, Business Analysis ou Gestion de projet IT — au Maroc ou à l'international.</p>
+        <a class="c-link" href="mailto:kecha.kawtar@gmail.com"><i class="ti ti-mail" aria-hidden="true"></i>kecha.kawtar@gmail.com</a>
+        <a class="c-link" href="tel:+212766314348"><i class="ti ti-phone" aria-hidden="true"></i>+212 766 314 348</a>
+        <a class="c-link" href="https://www.linkedin.com/in/kawtar-kacha-82b618172/" target="_blank"><i class="ti ti-brand-linkedin" aria-hidden="true"></i>linkedin.com/in/kawtar-kacha</a>
+        <a class="c-link"><i class="ti ti-map-pin" aria-hidden="true"></i>Rabat, Maroc</a>
+      </div>
+      <div class="c-form">
+        <input class="c-input" type="text" placeholder="Votre nom" />
+        <input class="c-input" type="email" placeholder="Votre email" />
+        <textarea class="c-input" rows="4" placeholder="Votre message..." style="resize:none"></textarea>
+        <button class="btn btn-p" style="align-self:flex-start;border:none" onclick="alert('Merci pour votre message ! Kawtar vous répondra très vite 🚀')">Envoyer 🚀</button>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer>
+  Conçu avec ✦ par <span>Kawtar KACHA</span> · Consultante ServiceNow & GRC · Devoteam · 2026
+</footer>
+
+<script>
+const roles=["Consultante ServiceNow","Spécialiste ITSM · FSM · HRSD · CSM","Qualifiée GRC ✦","Business Analyst en devenir","Chef de Projet IT demain"];
+let ri=0,ci=0,del=false;
+const el=document.getElementById('typed');
+function type(){
+  const w=roles[ri];
+  if(!del){el.textContent=w.slice(0,ci+1);ci++;if(ci===w.length){del=true;setTimeout(type,2200);return;}setTimeout(type,65);}
+  else{el.textContent=w.slice(0,ci-1);ci--;if(ci===0){del=false;ri=(ri+1)%roles.length;setTimeout(type,400);return;}setTimeout(type,38);}
+}
+type();
+
+let count=247;
+function bumpCount(){count++;document.getElementById('vc-num').textContent=count;}
+
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('in');
+      e.target.querySelectorAll('.sk-fill').forEach(b=>{
+        setTimeout(()=>{b.style.width=b.dataset.w+'%'},200);
+      });
+    }
+  });
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
